@@ -39,6 +39,8 @@
 ### Statistical methodology: Multiple testing
 
 @def multiple_testing_papers = [
+    "ZhuFoygelBarberIgnatiadis2026";
+    "IgnatiadisRoquain2026";
     "XiangFithianIgnatiadisSoloffWeinstein2026";
     "XiangIgnatiadisMcCullagh2024";
     "IgnatiadisWangRamdas2026";

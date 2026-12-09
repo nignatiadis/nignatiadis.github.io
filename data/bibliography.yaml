@@ -250,7 +250,8 @@
         - Peter McCullagh
     title: "Interpretation of local false discovery rates under the zero assumption"
     type: "Journal"
-    journal: "Statistical Science (forthcoming)"
+    journal: "Statistical Science, 41(4), 811-826"
+    closedaccess: "https://doi.org/10.1214/25-STS1011"
     arXiv: "https://arxiv.org/abs/2402.08792"
     reproduction_code: "https://github.com/nignatiadis/local-fdr-interpretation-paper"
     year: 2026
@@ -432,8 +433,10 @@
         - Junming Guan
         - Nikolaos Ignatiadis
     title: "Empirical Bayes Rebiasing"
-    type: "Preprint"
-    journal: "Working paper"
+    type: "Conference"
+    journal: "Advances in Neural Information Processing Systems 39 (NeurIPS 2026)"
+    conference: "https://openreview.net/forum?id=QIqata1493"
+    reproduction_code: "https://github.com/wyling01/eb-rebiasing"
     arXiv: "https://arxiv.org/abs/2605.08069"
     year: 2026
 
@@ -474,3 +477,26 @@
     arXiv: "https://arxiv.org/abs/2606.11548"
     year: 2026
     reproduction_code: "https://github.com/dan-xiang/clar-for-regression"
+
+"IgnatiadisRoquain2026":
+    author:
+        - Nikolaos Ignatiadis
+        - Etienne Roquain
+    title: "Empirical Bayes prepivoting under group invariance: false discovery rate control and moderated t-tests"
+    type: "Preprint"
+    journal: "Working paper"
+    arXiv: "https://arxiv.org/abs/2609.26764"
+    year: 2026
+    reproduction_code: "https://github.com/nignatiadis/compound-randomization-paper"
+
+"ZhuFoygelBarberIgnatiadis2026":
+    author:
+        - Jierui Zhu
+        - Rina Foygel Barber
+        - Nikolaos Ignatiadis
+    title: "A Local False Discovery Rate Framework for Compound p-values"
+    type: "Preprint"
+    journal: "Working paper"
+    arXiv: "https://arxiv.org/abs/2611.24555"
+    reproduction_code: "https://github.com/jerryzhu509/cp-lfdr-paper"
+    year: 2026
